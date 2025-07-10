@@ -4,9 +4,10 @@
 |-------------------|-------------------------------------------------------------------------------------------|
 | **Purpose**       | Displays filter buttons with counts; supports collapsing on mobile screens.               |
 | **Props**         | - `activeFilter` (string): currently selected filter<br>- `filterCounts` (object): counts per filter<br>- `onFilterChange` (function): called when filter changes |
-| **Behavior**      | - Shows filters: All, Result, Live, Upcoming<br>- Collapsible on screens < 1024px<br>- Calls `onFilterChange` when filter clicked |
-| **Styling**       | Uses styled-components; responsive layout; toggle button with chevron icons               |
-| **Testing Focus** | - Render all filters and counts<br>- Verify `onFilterChange` callback on click            |
+| **Behavior**      | - Shows filters: All, Result, Live, Upcoming<br>- Collapsible on screens narrower than 1024px<br>- Toggle button expands/collapses filters on mobile<br>- Calls `onFilterChange` when a filter is clicked |
+| **Styling**       | Uses styled-components; responsive layout; toggle button with animated chevron icons for collapse/expand |
+| **Accessibility** | Toggle button uses `aria-expanded` and `aria-label` to indicate collapse state and purpose |
+| **Testing Focus** | - Render all filters and counts<br>- Verify `onFilterChange` callback on filter click<br>- Verify toggle button visibility and functionality on mobile<br>- Check accessibility attributes (`aria-expanded`, `aria-label`) on toggle button |
 
 
 # MatchCard Component

@@ -31,7 +31,7 @@
 | **Testing Focus** | - Correct icon based on `isDarkMode`<br>- Calls toggle function on click                  |
 
 
-## General Notes
+# General Notes
 
 - All components use **styled-components** for styling and theme support.  
 - Components are written in **TypeScript** for type safety.  

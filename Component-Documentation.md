@@ -1,5 +1,3 @@
-## Component Documentation
-
 ### FilterBar Component
 
 | Aspect            | Details                                                                                   |

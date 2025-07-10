@@ -1,4 +1,4 @@
-### FilterBar Component
+# FilterBar Component
 
 | Aspect            | Details                                                                                   |
 |-------------------|-------------------------------------------------------------------------------------------|
@@ -9,7 +9,7 @@
 | **Testing Focus** | - Render all filters and counts<br>- Verify `onFilterChange` callback on click            |
 
 
-### MatchCard Component
+# MatchCard Component
 
 | Aspect            | Details                                                                                   |
 |-------------------|-------------------------------------------------------------------------------------------|
@@ -20,7 +20,7 @@
 | **Testing Focus** | - Render team names, competition, country<br>- Correct status and score display           |
 
 
-### ThemeToggle Component
+# ThemeToggle Component
 
 | Aspect            | Details                                                                                   |
 |-------------------|-------------------------------------------------------------------------------------------|

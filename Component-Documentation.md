@@ -31,12 +31,26 @@
 | **Styling**       | Circular button styled with styled-components; smooth transitions; theme colors           |
 | **Testing Focus** | - Correct icon based on `isDarkMode`<br>- Calls toggle function on click                  |
 
+---
+
+## Header Component
+
+| Aspect            | Details                                                                                   |
+|-------------------|-------------------------------------------------------------------------------------------|
+| **Purpose**       | Displays the application title and a theme toggle button                                  |
+| **Props**         | - `isDarkMode` (boolean): current theme mode<br>- `toggleTheme` (function): toggle handler |
+| **Behavior**      | - Shows the title "Live Score"<br>- Renders the `ThemeToggle` component<br>- Calls `toggleTheme` when toggle button is clicked |
+| **Styling**       | Uses styled-components; flex layout with space between title and toggle; responsive font sizes and spacing |
+| **Accessibility** | Theme toggle button includes accessible name (aria-label) for screen readers             |
+| **Testing Focus** | - Renders the title text<br>- Renders the theme toggle button<br>- Calls `toggleTheme` on toggle button click |
+
+---
 
 # General Notes
 
 - All components use **styled-components** for styling and theme support.  
 - Components are written in **TypeScript** for type safety.  
-- Wrap components in `ThemeProvider` with your theme when rendering or testing.  
+- Wrap components in `ThemeProvider` with the theme when rendering or testing.  
 - Accessibility attributes like `aria-label` and `aria-expanded` are used for better usability and testability.
 
 
